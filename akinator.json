@@ -1,0 +1,33 @@
+{
+  "pregunta": "¿Es una persona real?",
+  "si": {
+    "pregunta": "juega furbol?",
+    "si": {
+      "pregunta": "es de chivas?",
+      "si": {
+        "respuesta": "piojo alvarado"
+      },
+      "no": {
+        "pregunta": "es de atlas",
+        "si": {
+          "respuesta": "luis esteves"
+        },
+        "no": {
+          "respuesta": "jeremy marquez"
+        }
+      }
+    },
+    "no": {
+      "respuesta": "Albert Einstein"
+    }
+  },
+  "no": {
+    "pregunta": "es de slytherin",
+    "si": {
+      "respuesta": "draco malfoy"
+    },
+    "no": {
+      "respuesta": "Harry Potter"
+    }
+  }
+}
